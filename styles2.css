@@ -1,0 +1,506 @@
+
+/* =====================================
+   GENERAL STYLING
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: black;
+    color: white;
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+#header {
+    width: 100%;
+    background: black;
+}
+
+.container1 {
+    padding: 65px 5% 25px;
+}
+
+p {
+    font-style: black;
+    font-size: 19px;
+    justify-content: center;
+    align-items: center;
+}
+/* =====================================
+   NAVIGATION
+===================================== */
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.logo {
+    width: 60px;
+    height: auto;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    list-style: none;
+    margin: 10px 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    position: relative;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav ul li a::after {
+    height: 3px;
+    width: 0;
+    content: '';
+    position: absolute;
+    background: white;
+    left: 0;
+    bottom: -6px;
+    transition: 0.5s;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+
+/* =====================================
+   PROJECT TITLE
+===================================== */
+
+.head-2 {
+    color: white;
+    background: none;
+
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    text-align: center;
+
+    margin: 90px 0 15px;
+
+    animation: slideIn 1s ease-in-out;
+}
+
+
+/* =====================================
+   COVER PHOTO
+===================================== */
+
+.cover-photo {
+    position: relative;
+    left: 20px; 
+    width: 100%;
+    height: 750px;
+    overflow: hidden;
+    background: #141414;
+}
+
+.cover-photo img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center top;
+
+    display: block;
+}
+
+
+/* =====================================
+   PROTOTYPE SECTION
+===================================== */
+
+.prototype-section {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    width: 90%;
+    margin: 30px auto;
+
+    align-items: start;
+}
+
+
+/* =====================================
+   PROTOTYPE CARDS
+===================================== */
+
+.prototype-item {
+    min-width: 0;
+
+    text-align: center;
+
+    background: #141414;
+
+    border: 2px solid white;
+    border-radius: 12px;
+
+    padding: 15px;
+
+    overflow: hidden;
+}
+
+.prototype-item h2 {
+    color: white;
+    background: none;
+
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+    font-size: 30px;
+    text-align: center;
+
+    margin: 5px 0 20px;
+}
+
+
+/* =====================================
+   IMAGE / VIDEO CONTAINER
+===================================== */
+
+.container2 {
+    width: 100%;
+
+    aspect-ratio: 4 / 3;
+
+    margin: 0 auto;
+
+    overflow: hidden;
+
+    border: 6px solid white;
+    border-radius: 10px;
+
+    background: #141414;
+}
+
+
+/* =====================================
+   SLIDER WRAPPER
+===================================== */
+
+.wrapper {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+}
+
+.wrapper video,
+.wrapper img {
+    width: 100%;
+    height: 100%;
+
+    flex: 0 0 100%;
+
+    object-fit: contain;
+}
+
+
+/* =====================================
+   PROTOTYPE 1
+   1 VIDEO + 4 IMAGES
+===================================== */
+
+.prototype-item:nth-child(1) .wrapper {
+    animation: slideSSL 49s infinite ease-in-out;
+}
+
+@keyframes slideSSL {
+
+    0%, 59% {
+        transform: translateX(0);
+    }
+
+    61.5%, 70% {
+        transform: translateX(-100%);
+    }
+
+    72.5%, 81% {
+        transform: translateX(-200%);
+    }
+
+    83.5%, 92% {
+        transform: translateX(-300%);
+    }
+
+    94.5%, 98% {
+        transform: translateX(-400%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+
+/* =====================================
+   PROTOTYPE 2
+   3 IMAGES
+===================================== */
+
+.prototype-item:nth-child(2) .wrapper {
+    animation: slidePrototype2 15s infinite ease-in-out;
+}
+
+@keyframes slidePrototype2 {
+
+    0%, 29% {
+        transform: translateX(0);
+    }
+
+    33%, 62% {
+        transform: translateX(-100%);
+    }
+
+    66%, 96% {
+        transform: translateX(-200%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+
+/* =====================================
+   FINAL PRODUCT
+   5 IMAGES
+===================================== */
+
+.prototype-item:nth-child(3) .wrapper {
+    animation: slideFinal 25s infinite ease-in-out;
+}
+
+@keyframes slideFinal {
+
+    0%, 19% {
+        transform: translateX(0);
+    }
+
+    20%, 39% {
+        transform: translateX(-100%);
+    }
+
+    40%, 59% {
+        transform: translateX(-200%);
+    }
+
+    60%, 79% {
+        transform: translateX(-300%);
+    }
+
+    80%, 99% {
+        transform: translateX(-400%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+
+/* =====================================
+   OTHER ORIGINAL SLIDERS
+===================================== */
+
+@keyframes slide {
+
+    0%, 13% {
+        transform: translateX(0);
+    }
+
+    16.6%, 30% {
+        transform: translateX(-100%);
+    }
+
+    33.3%, 46% {
+        transform: translateX(-200%);
+    }
+
+    50%, 63% {
+        transform: translateX(-300%);
+    }
+
+    66.6%, 80% {
+        transform: translateX(-400%);
+    }
+
+    83.3%, 96% {
+        transform: translateX(-500%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.wrapper1 {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    animation: slide 15s infinite;
+}
+
+.wrapper3 {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    animation: slide 15s infinite ease-in-out;
+}
+
+.wrapper3 img {
+    width: 100%;
+    height: 100%;
+    flex: 0 0 100%;
+    object-fit: contain;
+}
+
+
+/* =====================================
+   ORIGINAL CONTAINER 3
+===================================== */
+
+.container3 {
+    height: 550px;
+    width: 355px;
+
+    margin: 30px auto 0 auto;
+
+    position: relative;
+    overflow: hidden;
+
+    border: 20px solid white;
+    border-radius: 10px;
+}
+
+
+/* =====================================
+   ORIGINAL HEADING ANIMATIONS
+===================================== */
+
+@keyframes slideInleft {
+
+    from {
+        transform: translateX(-90%);
+    }
+
+    to {
+        transform: translateX(0%);
+    }
+}
+
+.head-1 {
+    animation: slideInleft 3s ease-in-out;
+    color: white;
+}
+
+@keyframes slideIn {
+
+    from {
+        margin-left: -100%;
+    }
+
+    to {
+        margin-left: 0%;
+    }
+}
+
+.head-3 {
+    animation: slideIn 5s ease-in-out;
+    color: white;
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .prototype-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 95%;
+    }
+
+    .cover-photo {
+        height: 300px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 650px) {
+
+    .container1 {
+        padding: 30px 5% 20px;
+    }
+
+    .logo {
+        width: 50px;
+    }
+
+    nav ul li {
+        margin: 8px;
+    }
+
+    nav ul li a {
+        font-size: 20px;
+    }
+
+    .head-2 {
+        font-size: 22px;
+        margin: 55px 0 15px;
+    }
+
+    .cover-photo {
+        height: 220px;
+    }
+
+    .prototype-section {
+        grid-template-columns: 1fr;
+        width: 90%;
+        gap: 25px;
+    }
+
+    .prototype-item h2 {
+        font-size: 25px;
+    }
+
+    .container3 {
+        max-width: 100%;
+    }
+
+}
